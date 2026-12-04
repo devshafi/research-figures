@@ -31,3 +31,6 @@ fk.caption(fig, "Attack success across five models")
 fk.save_fig(fig, "study08/attack_by_model")   # figures/study08/attack_by_model.svg + .png
 ```
 The figures folder comes from a `figures.toml` (`root = "figures"`) at the project root.
+
+## Licence
+MIT, see `LICENSE`.
